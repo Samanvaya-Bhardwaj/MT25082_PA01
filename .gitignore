@@ -1,0 +1,97 @@
+# MT25082 - Operating Systems Assignment
+# .gitignore file
+# Excludes binaries, executables, and temporary files from git
+
+# ============================================
+# Compiled Executables (DO NOT UPLOAD!)
+# ============================================
+MT25082_Part_A_Program_A
+MT25082_Part_A_Program_B
+
+# ============================================
+# Object Files and Intermediate Files
+# ============================================
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# Monitoring Output Files
+# ============================================
+tmp_monitoring_*/
+*.log
+part_d_output.log
+
+# Temporary CPU result files
+/tmp/cpu_result_*
+
+# Top and iostat output files
+top_*.txt
+iostat_*.txt
+
+# ============================================
+# I/O Workload Temporary Files
+# ============================================
+/tmp/io_workload_*
+io_test_file_*
+
+# ============================================
+# IDE and Editor Files
+# ============================================
+.vscode/
+.idea/
+*.code-workspace
+
+# ============================================
+# Backup Files
+# ============================================
+*.bak
+*.backup
+*_backup
+
+# ============================================
+# Core Dumps
+# ============================================
+core
+core.*
+
+# ============================================
+# KEEP THESE FILES (explicitly not ignored)
+# ============================================
+# Source code
+!MT25082_Part_A_Program_A.c
+!MT25082_Part_A_Program_B.c
+!MT25082_Part_B_Workers.c
+
+# Shell scripts
+!MT25082_Part_C_shell.sh
+!MT25082_Part_D_shell.sh
+
+# CSV data files (REQUIRED)
+!MT25082_Part_C_CSV.csv
+!MT25082_Part_D_CSV.csv
+
+# Plot images (REQUIRED)
+!MT25082_Part_C_plot.png
+!MT25082_Part_D_plot.png
+
+# Documentation (REQUIRED)
+!README.md
+!Makefile
+!MT25082_Report.pdf
+!MT25082_Report.md
+
+# Git configuration
+!.gitignore
