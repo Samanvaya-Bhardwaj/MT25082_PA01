@@ -26,6 +26,8 @@ MT25082_Part_A_Program_B
 *.swo
 *~
 .DS_Store
+report.md
+ASSIGNMENT_STATUS.md
 
 # ============================================
 # Monitoring Output Files
